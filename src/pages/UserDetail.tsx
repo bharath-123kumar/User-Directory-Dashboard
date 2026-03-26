@@ -152,7 +152,7 @@ const UserDetail: React.FC = () => {
                <div className="md:col-span-2 p-6 bg-slate-900/40 rounded-2xl border border-border/40 flex items-center justify-between">
                   <div>
                     <p className="text-[10px] font-bold tracking-widest text-slate-600 uppercase mb-1">Satellite Coordinates</p>
-                    <p className="font-mono text-xs text-text-dim uppercase tracking-widest">LAT:{user.address.geo.lat} // LNG:{user.address.geo.lng}</p>
+                    <p className="font-mono text-xs text-text-dim uppercase tracking-widest">LAT:{user.address.geo.lat} {" // "} LNG:{user.address.geo.lng}</p>
                   </div>
                   <motion.div whileHover={{ scale: 1.1 }} className="w-12 h-12 bg-accent/20 rounded-xl flex items-center justify-center cursor-pointer">
                     <Link className="w-5 h-5 text-accent" />
